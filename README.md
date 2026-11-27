@@ -5,7 +5,7 @@
 
 <img src="./speedtest.png" width="50%" alt="云驰VPN全球50条线路SpeedTest测速报告">
 
-## 🚀 云驰 VPN｜13年老品牌 · 无限套餐
+## 🚀 云驰 VPN｜13年老品牌 · 无限流量
 
 云驰 VPN 致力于为用户提供高速、稳定、省心的网络代理服务，满足科学上网、海外学习、跨境办公、AI 工具使用及日常娱乐等网络需求。
 
@@ -15,9 +15,8 @@
 
 ### 🌐 官方网站
 
-- **[立即购买套餐｜24小时自动开通](https://www.mirolink.ink/buy.html)**
-- **[免费体验｜先体验再购买](https://www.mirolink.ink/buy.html)**
-- **[客户端下载｜支持四大操作系统](https://www.mirolink.ink/index.html#download)**
+- **[官网购买套餐｜24小时自动开通](https://www.mirolink.ink/buy.html)**
+- **[客户端下载｜支持小火箭和Clash导入订阅](https://www.mirolink.ink/index.html#download)**
 
 ---
 
