@@ -3,7 +3,7 @@
 
 > 🕒 最后更新时间：2026-11-27 07:00:00
 
-![云驰VPN全球50条线路SpeedTest测速报告](./speedtest.png)
+<img src="./speedtest.png" width="50%" alt="云驰VPN全球50条线路SpeedTest测速报告">
 
 ## 🚀 云驰 VPN｜13年老品牌 · 无限套餐
 
